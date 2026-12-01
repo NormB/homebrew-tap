@@ -2,16 +2,16 @@ class Sipnab < Formula
   desc "SIP & RTP capture, analysis, and security tool"
   homepage "https://sipnab.com"
   license any_of: ["MIT", "Apache-2.0"]
-  version "0.5.278"
+  version "0.5.279"
 
   on_macos do
     on_arm do
-      url "https://github.com/NormB/sipnab/releases/download/v0.5.278/sipnab-0.5.278-aarch64-apple-darwin.tar.gz"
-      sha256 "d0cba2fac5174ad08389b5d1c421662ca978cf04fe0b9d18b6548e76ad4f6f28"
+      url "https://github.com/NormB/sipnab/releases/download/v0.5.279/sipnab-0.5.279-aarch64-apple-darwin.tar.gz"
+      sha256 "feab5ef8c151aa59a8b464d6cafb976abdf2c92fa68b75651e2249c0b5766ac7"
     end
     on_intel do
-      url "https://github.com/NormB/sipnab/releases/download/v0.5.278/sipnab-0.5.278-x86_64-apple-darwin.tar.gz"
-      sha256 "6ccb9cc65f92ab101164791edb4305a73d856cb5b09eca19bc4b141b8c16c044"
+      url "https://github.com/NormB/sipnab/releases/download/v0.5.279/sipnab-0.5.279-x86_64-apple-darwin.tar.gz"
+      sha256 "1b5725f16bd83b09b8eb2ae5c7ab1caa23e27e11065ef3bd649b8823b30d28e3"
     end
   end
 
@@ -19,12 +19,12 @@ class Sipnab < Formula
     # The gnu binaries dynamically link libpcap (and need it at runtime).
     depends_on "libpcap"
     on_arm do
-      url "https://github.com/NormB/sipnab/releases/download/v0.5.278/sipnab-0.5.278-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "292a906f3dbb6b82284ec973f9f69f1b0ed70f5040fae2c9a7358d7b73938bc8"
+      url "https://github.com/NormB/sipnab/releases/download/v0.5.279/sipnab-0.5.279-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "0f6ddc367114e7e76bd850745edc8fb226422b642ef713ba8021493dcdbb3fbb"
     end
     on_intel do
-      url "https://github.com/NormB/sipnab/releases/download/v0.5.278/sipnab-0.5.278-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "1cc633ae55666865424ca595b7dd1b54315f3cc583de93d903716fa590791360"
+      url "https://github.com/NormB/sipnab/releases/download/v0.5.279/sipnab-0.5.279-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "0d0b62b41de744033327f788ebef0c3d91cf8be4812cfb932e1ac5477d15edc3"
     end
   end
 
