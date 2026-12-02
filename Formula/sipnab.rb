@@ -2,16 +2,16 @@ class Sipnab < Formula
   desc "SIP & RTP capture, analysis, and security tool"
   homepage "https://sipnab.com"
   license any_of: ["MIT", "Apache-2.0"]
-  version "0.5.280"
+  version "0.5.281"
 
   on_macos do
     on_arm do
-      url "https://github.com/NormB/sipnab/releases/download/v0.5.280/sipnab-0.5.280-aarch64-apple-darwin.tar.gz"
-      sha256 "770eb404679668ea70e4bbb712aeba36a667210cb0315b53bd85bd0569455ac7"
+      url "https://github.com/NormB/sipnab/releases/download/v0.5.281/sipnab-0.5.281-aarch64-apple-darwin.tar.gz"
+      sha256 "1c6d4ea33aea10cf18b40559e875c5a8b7a329e1e610d16d744a1482bf50230e"
     end
     on_intel do
-      url "https://github.com/NormB/sipnab/releases/download/v0.5.280/sipnab-0.5.280-x86_64-apple-darwin.tar.gz"
-      sha256 "48a0d1a92109228013743cdeca0b58ccad548345e668339ef833e46c87d93228"
+      url "https://github.com/NormB/sipnab/releases/download/v0.5.281/sipnab-0.5.281-x86_64-apple-darwin.tar.gz"
+      sha256 "36cb6e3900cfc11d5c55e087503c3643a6fa9b6bbdb4a0a6ba3244c096b09145"
     end
   end
 
@@ -19,12 +19,12 @@ class Sipnab < Formula
     # The gnu binaries dynamically link libpcap (and need it at runtime).
     depends_on "libpcap"
     on_arm do
-      url "https://github.com/NormB/sipnab/releases/download/v0.5.280/sipnab-0.5.280-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "b704f0f8937fe5165921118e570580dda1a1fbbd092a360285f76d06d1a403af"
+      url "https://github.com/NormB/sipnab/releases/download/v0.5.281/sipnab-0.5.281-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "d62c3184699c88fa068b1aa8d235abfd4362ed405a625ecdf9e807979a2c82d3"
     end
     on_intel do
-      url "https://github.com/NormB/sipnab/releases/download/v0.5.280/sipnab-0.5.280-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "ec356efe46d0db6a8b7b6bacc816298dd7c2cb8428304d5f3cf1f68a1afa44df"
+      url "https://github.com/NormB/sipnab/releases/download/v0.5.281/sipnab-0.5.281-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "04239c1d86b52f42c5a06f055731a44b91d937787ccac98da00343c7c227b8f8"
     end
   end
 
