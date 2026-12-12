@@ -2,16 +2,16 @@ class Sipnab < Formula
   desc "SIP & RTP capture, analysis, and security tool"
   homepage "https://sipnab.com"
   license any_of: ["MIT", "Apache-2.0"]
-  version "0.5.284"
+  version "0.5.285"
 
   on_macos do
     on_arm do
-      url "https://github.com/NormB/sipnab/releases/download/v0.5.284/sipnab-0.5.284-aarch64-apple-darwin.tar.gz"
-      sha256 "8dcb3906a700abd36c8119d40c55bd64a5bb8b19ce6951be0fad338d482b4794"
+      url "https://github.com/NormB/sipnab/releases/download/v0.5.285/sipnab-0.5.285-aarch64-apple-darwin.tar.gz"
+      sha256 "799c4d908102bb1140db5caa08677528bb595f8ec4f674e256fad6f79adb702a"
     end
     on_intel do
-      url "https://github.com/NormB/sipnab/releases/download/v0.5.284/sipnab-0.5.284-x86_64-apple-darwin.tar.gz"
-      sha256 "922208cd61855ad9b73148f68fb92565c759fc2d54bcec0a734f9962172393b6"
+      url "https://github.com/NormB/sipnab/releases/download/v0.5.285/sipnab-0.5.285-x86_64-apple-darwin.tar.gz"
+      sha256 "607f7a1c424a7433bf6e8f097f1dc2ccccfffd8a9fa2c0c056276228bf42ff53"
     end
   end
 
@@ -19,12 +19,12 @@ class Sipnab < Formula
     # The gnu binaries dynamically link libpcap (and need it at runtime).
     depends_on "libpcap"
     on_arm do
-      url "https://github.com/NormB/sipnab/releases/download/v0.5.284/sipnab-0.5.284-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "4861ef7ecd90fbf64513d4f727b7382a330397d307b3611c352916624f8fbc29"
+      url "https://github.com/NormB/sipnab/releases/download/v0.5.285/sipnab-0.5.285-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "77406ce367c9c1aab6e27763bb8b2e94bf14c8d645ae7010e296b6e2d17b78a5"
     end
     on_intel do
-      url "https://github.com/NormB/sipnab/releases/download/v0.5.284/sipnab-0.5.284-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "83df8568e9ff8a9fe8ab47677a7c435b0dad074f0d7bbc90248921f45dbe9fea"
+      url "https://github.com/NormB/sipnab/releases/download/v0.5.285/sipnab-0.5.285-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "6835c3e3fa428c80d7728b1a9b6d4fcead67a1dd701c172ffd153feaf9f8dad4"
     end
   end
 
