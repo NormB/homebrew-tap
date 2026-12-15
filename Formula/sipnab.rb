@@ -2,29 +2,27 @@ class Sipnab < Formula
   desc "SIP & RTP capture, analysis, and security tool"
   homepage "https://sipnab.com"
   license any_of: ["MIT", "Apache-2.0"]
-  version "0.5.293"
+  version "0.5.294"
 
   on_macos do
-    on_arm do
-      url "https://github.com/NormB/sipnab/releases/download/v0.5.293/sipnab-0.5.293-aarch64-apple-darwin.tar.gz"
-      sha256 "d70f2d67a19c89dbb7bc740ac9d8f2da5b6e0ca36fd7f55f785a8c2cbc03d4d6"
-    end
-    on_intel do
-      url "https://github.com/NormB/sipnab/releases/download/v0.5.293/sipnab-0.5.293-x86_64-apple-darwin.tar.gz"
-      sha256 "b415c64e8da3db62e6e11c0cf71e4f3d6239bf1c11c31b2dc4c83f5cba277a1b"
-    end
+    # Apple Silicon only: sipnab publishes no Intel macOS archive after
+    # 0.5.293. On an Intel Mac, build it: cargo install sipnab --locked
+    # (https://sipnab.com/docs/install/).
+    depends_on arch: :arm64
+    url "https://github.com/NormB/sipnab/releases/download/v0.5.294/sipnab-0.5.294-aarch64-apple-darwin.tar.gz"
+    sha256 "57744f963433a21ae3e089a5b1bd76b40f5314900bbd74226ead671648abee6e"
   end
 
   on_linux do
     # The gnu binaries dynamically link libpcap (and need it at runtime).
     depends_on "libpcap"
     on_arm do
-      url "https://github.com/NormB/sipnab/releases/download/v0.5.293/sipnab-0.5.293-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "2b84784afdba2b35d6b6432709be0eabaeceb4f10509460dbf39ff41d374f3f3"
+      url "https://github.com/NormB/sipnab/releases/download/v0.5.294/sipnab-0.5.294-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "52615816d77410a78dcf6139ddbb8f97d70add42a3bca29292e46a51a654e38b"
     end
     on_intel do
-      url "https://github.com/NormB/sipnab/releases/download/v0.5.293/sipnab-0.5.293-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "0ccea82a572b67d2fee469f22ac040d41ab45f13aff13ac13ab3645262d10a23"
+      url "https://github.com/NormB/sipnab/releases/download/v0.5.294/sipnab-0.5.294-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "7e6428d532009699a6f07cba8277579d61fa89d411618d059672e677ed1e91b4"
     end
   end
 
