@@ -2,27 +2,27 @@ class Sipnab < Formula
   desc "SIP & RTP capture, analysis, and security tool"
   homepage "https://sipnab.com"
   license any_of: ["MIT", "Apache-2.0"]
-  version "0.5.304"
+  version "0.6.0"
 
   on_macos do
     # Apple Silicon only: sipnab publishes no Intel macOS archive after
     # 0.5.293. On an Intel Mac, build it: cargo install sipnab --locked
     # (https://sipnab.com/docs/install/).
     depends_on arch: :arm64
-    url "https://github.com/NormB/sipnab/releases/download/v0.5.304/sipnab-0.5.304-aarch64-apple-darwin.tar.gz"
-    sha256 "356d177406b5efbac6dbebd8a0c852f97c3e0a6041f9cac8babbc6c4dc8bc77e"
+    url "https://github.com/NormB/sipnab/releases/download/v0.6.0/sipnab-0.6.0-aarch64-apple-darwin.tar.gz"
+    sha256 "6d4c3c9c1e54541a98203b11f1bd6af570c314de438f0db643abebcf2b1732d3"
   end
 
   on_linux do
     # The gnu binaries dynamically link libpcap (and need it at runtime).
     depends_on "libpcap"
     on_arm do
-      url "https://github.com/NormB/sipnab/releases/download/v0.5.304/sipnab-0.5.304-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "02b1e82e45ab7af5318f5621b81651f456f3d98a6ccc8085e63c3e192f38ab0f"
+      url "https://github.com/NormB/sipnab/releases/download/v0.6.0/sipnab-0.6.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "0e9a93837aeb1939638c96fc509fbb71dbd16be737659008411296db654b71e1"
     end
     on_intel do
-      url "https://github.com/NormB/sipnab/releases/download/v0.5.304/sipnab-0.5.304-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "b20311a0cf9df981d80f05e34b1192d78f47bd2531a6c21d526915470b95c711"
+      url "https://github.com/NormB/sipnab/releases/download/v0.6.0/sipnab-0.6.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "faa67f15281154d48e8d5ab04b3589ec8d78b93c2205e75f5f103507b2b4adeb"
     end
   end
 
